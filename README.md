@@ -12,21 +12,21 @@
 1. 多模态领域
    - [MMPareto Boosting Multimodal Learning with Innocent Unimodal Assistance](<多模态/MMPareto Boosting Multimodal Learning with Innocent Unimodal Assistance.pdf>)  
      使用改良的Pareto应用于多模态学习领域，解决了原有的Pareto应用于多模态学习领域会损害模型泛化能力的问题  
-     论文链接：[MMPareto Boosting Multimodal Learning with Innocent Unimodal Assistance](https://doi.org/10.48550/arXiv.2405.17730)
+     论文链接：[点这里](https://doi.org/10.48550/arXiv.2405.17730)
      
    - [Harnessing Frozen Unimodal Encoders for Flexible Multimodal Alignment](<多模态/Harnessing Frozen Unimodal Encoders for Flexible Multimodal Alignment.pdf>)  
      本篇论文基于团队上一研究成果，通过引入CKA标准衡量单模态编码器间的相似性，挑选出较为相似的编码器对，并且通过一个轻量化的投影器将其连接在一起，实现多模态能力  
-     论文链接：[Harnessing Frozen Unimodal Encoders for Flexible Multimodal Alignment](<https://openaccess.thecvf.com/content/CVPR2025/papers/Maniparambil_Harnessing_Frozen_Unimodal_Encoders_for_Flexible_Multimodal_Alignment_CVPR_2025_paper.pdf>)
+     论文链接：[点这里](<https://openaccess.thecvf.com/content/CVPR2025/papers/Maniparambil_Harnessing_Frozen_Unimodal_Encoders_for_Flexible_Multimodal_Alignment_CVPR_2025_paper.pdf>)
 
    - [Lost in Embeddings: Information Loss in Vision–Language Models](<多模态/Lost in Embeddings Information：Loss in Vision–Language Models.pdf>)  
      本篇论文研究了使用投影器实现的VLM中投影器造成的表征信息损失，并研究了这种损失对于模型性能的影响  
-     论文链接：[Lost in Embeddings: Information Loss in Vision–Language Models](<https://arxiv.org/pdf/2509.11986>)
+     论文链接：[点这里](<https://arxiv.org/pdf/2509.11986>)
 
    - [Quantifying Representation Reliability in Self-Supervised Learning Models](<多模态/Quantifying Representation Reliabilityin Self-Supervised Learning Models.pdf>)   
      本片论文研究了在没有下游任务的场景下，我们如何度量自监督的预训练模型产生的表征的质量，这直接影响了使用预训练模型进行微调的下游任务模型的性能  
-     论文链接：[Quantifying Representation Reliability in Self-Supervised Learning Models](<https://arxiv.org/pdf/2306.00206>)  
+     论文链接：[点这里](<https://arxiv.org/pdf/2306.00206>)  
      
 3. RAG领域
    - [Retrieval-Augmented Generation for Large Language Models A Survey](<RAG/Retrieval-Augmented Generation for Large Language Models A Survey.pdf>)  
      一篇RAG的综述文章，适合想要初步了解这个方向的学习者  
-     论文链接：[Retrieval-Augmented Generation for Large Language Models A Survey](https://simg.baai.ac.cn/paperfile/25a43194-c74c-4cd3-b60f-0a1f27f8b8af.pdf)
+     论文链接：[点这里](https://simg.baai.ac.cn/paperfile/25a43194-c74c-4cd3-b60f-0a1f27f8b8af.pdf)
